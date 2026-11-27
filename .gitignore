@@ -1,0 +1,19 @@
+# Private working notes (kept on this computer only, not published)
+RULES.md
+PROGRESS.md
+PRODUCT.md
+DESIGN.md
+
+# Design tool working files
+.impeccable/
+
+# Browser test output
+.playwright-cli/
+**/.playwright-cli/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+__pycache__/

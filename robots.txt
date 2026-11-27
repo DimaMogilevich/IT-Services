@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dimamogilevich.github.io/IT-Services/sitemap.xml
