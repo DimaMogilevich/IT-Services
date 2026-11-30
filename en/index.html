@@ -79,7 +79,7 @@
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#process">How it works</a>
-        <a href="#tracks">Ways of working</a>
+        <a href="#tracks">Pricing</a>
         <a href="#about">About</a>
         <a href="#contact" class="nav-cta">Send a request</a>
       </nav>
@@ -90,9 +90,12 @@
     <a href="#hero" data-label="Top"><span class="sr-only">Top</span></a>
     <a href="#direct" data-label="Why directly"><span class="sr-only">Why directly</span></a>
     <a href="#services" data-label="Services"><span class="sr-only">Services</span></a>
+    <a href="#packages" data-label="Packages"><span class="sr-only">Packages</span></a>
     <a href="#process" data-label="How it works"><span class="sr-only">How it works</span></a>
-    <a href="#tracks" data-label="Ways of working"><span class="sr-only">Ways of working</span></a>
+    <a href="#tracks" data-label="Pricing"><span class="sr-only">Pricing</span></a>
+    <a href="#examples" data-label="Examples"><span class="sr-only">Examples</span></a>
     <a href="#about" data-label="About"><span class="sr-only">About</span></a>
+    <a href="#faq" data-label="FAQ"><span class="sr-only">FAQ</span></a>
     <a href="#contact" data-label="Contact"><span class="sr-only">Contact</span></a>
   </nav>
 
@@ -214,7 +217,40 @@
       </div>
     </section>
 
-    <section class="section" id="process">
+    <section class="section" id="packages">
+      <div class="container">
+        <h2>Fixed-price packages</h2>
+        <p class="section-lead">A defined check with a clear result. Useful when you want to know where you stand before deciding what to fix.</p>
+        <div class="packages">
+          <article class="package">
+            <h3>Microsoft 365 Security Check</h3>
+            <p class="pk-for">For every business using Microsoft 365</p>
+            <ul><li>Two-factor sign-in, admin accounts and file sharing</li><li>Email protection against spoofing and phishing</li><li>A prioritised list of fixes</li></ul>
+            <div class="pk-foot"><p class="price">From 3,500 ₪ / 900 €</p><a class="btn btn-ghost" href="#contact" data-topic="Microsoft 365 Security Check">Order this check</a></div>
+          </article>
+          <article class="package">
+            <h3>Licence Savings Review</h3>
+            <p class="pk-for">For businesses with 20+ users</p>
+            <ul><li>Microsoft 365 licences that are unused or the wrong type</li><li>Proof from real sign-in data</li><li>How much you can save each month</li></ul>
+            <div class="pk-foot"><p class="price">From 2,000 ₪ / 500 €</p><a class="btn btn-ghost" href="#contact" data-topic="Licence Savings Review">Order this check</a></div>
+          </article>
+          <article class="package">
+            <h3>Backup &amp; Restore Test</h3>
+            <p class="pk-for">For small and mid-size businesses</p>
+            <ul><li>A real test restore, not just a status check</li><li>What is backed up and what isn&#x27;t</li><li>Recommendations to close the gaps</li></ul>
+            <div class="pk-foot"><p class="price">From 1,800 ₪ / 450 €</p><a class="btn btn-ghost" href="#contact" data-topic="Backup &amp; Restore Test">Order this check</a></div>
+          </article>
+          <article class="package">
+            <h3>Active Directory Health Check</h3>
+            <p class="pk-for">For companies with servers and an IT team</p>
+            <ul><li>Replication, DNS and domain controllers</li><li>Stale accounts, excess rights and risky settings</li><li>A graded report and a fix plan</li></ul>
+            <div class="pk-foot"><p class="price">From 2,800 ₪ / 700 €</p><a class="btn btn-ghost" href="#contact" data-topic="Active Directory Health Check">Order this check</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="process">
       <div class="container">
         <h2>How it works</h2>
         <p class="section-lead">Everything happens remotely and by email. No waiting for a technician to come over.</p>
@@ -228,15 +264,59 @@
       </div>
     </section>
 
-    <section class="section section-deep" id="tracks">
+    <section class="section" id="tracks">
       <div class="container">
-        <h2>Ways of working</h2>
-        <p class="section-lead">Choose what suits your business. The price depends on the scope and is agreed by email before work begins.</p>
+        <h2>Ways of working and pricing</h2>
+        <p class="section-lead">Choose what suits your business. These are starting prices; the final price is agreed by email before work begins.</p>
         <div class="tracks">
-          <div class="track"><h3>One-time fix</h3><p>One issue, one solution. You pay only for what was done.</p></div>
-          <div class="track"><h3>Project</h3><p>A scope defined up front: moving to Microsoft 365, a security review, an Active Directory clean-up, building infrastructure.</p></div>
-          <div class="track"><h3>Hour bank</h3><p>A block of prepaid hours, used as needed over time.</p></div>
-          <div class="track"><h3>Monthly retainer</h3><p>Ongoing remote IT support for a fixed monthly fee.</p></div>
+          <div class="track"><h3>One-time fix</h3><p>One issue, one solution. You pay only for what was done.</p><p class="price"><span class="nw">From 250 ₪ / 50 € per hour</span></p></div>
+          <div class="track"><h3>Project</h3><p>A scope defined up front: moving to Microsoft 365, a security review, an Active Directory clean-up, building infrastructure.</p><p class="price"><span class="nw">Fixed price by scope</span></p></div>
+          <div class="track"><h3>Hour bank</h3><p>A block of prepaid hours, used as needed over time.</p><p class="price"><span class="nw">10 hours: 2,300 ₪ / 450 €</span><span class="sep"> · </span><span class="nw">20 hours: 4,200 ₪ / 800 €</span></p></div>
+          <div class="track"><h3>Monthly retainer</h3><p>Ongoing remote IT support for a fixed monthly fee.</p><p class="price"><span class="nw">Israel: from 150 ₪ per workstation a month</span><span class="sep"> · </span><span class="nw">Europe: from 120 € a month</span></p></div>
+        </div>
+        <div class="oncall">
+          <div class="oncall-copy">
+            <h3>A senior engineer on call for your IT team</h3>
+            <p>For companies that already have IT staff: monthly hours for hard problems, advice and projects, answered directly by a senior engineer.</p>
+          </div>
+          <div class="oncall-side">
+            <p class="price"><span class="nw">8 hours a month: 2,600 ₪ / 600 €</span></p>
+            <a class="btn btn-ghost" href="#contact" data-topic="Senior engineer on call">Order this check</a>
+          </div>
+        </div>
+        <p class="price-note">Senior work (servers, cloud, security and Active Directory) is charged at 400 ₪ / 80 € per hour. </p>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="examples">
+      <div class="container">
+        <h2>Examples from real work</h2>
+        <p class="section-lead">Real projects from large enterprise environments. Organisation names are not published.</p>
+        <div class="examples">
+          <article class="example">
+            <h3>Microsoft 365 licence audit across about 3,000 accounts</h3>
+            <dl>
+              <div><dt>Challenge</dt><dd>Checking who actually used their licence was done by hand, from three different data sources.</dd></div>
+              <div><dt>What was done</dt><dd>I built a tool that merges sign-in data from Active Directory and Microsoft 365 into one view.</dd></div>
+              <div class="ex-result"><dt>Result</dt><dd>About 250 unused E5 licences (around 8% of accounts) were identified, each backed by evidence, and could be reclaimed.</dd></div>
+            </dl>
+          </article>
+          <article class="example">
+            <h3>Replacing the EDR security platform for 3,000 users and 300+ servers</h3>
+            <dl>
+              <div><dt>Challenge</dt><dd>The security vendor had to change without leaving machines unprotected or running two agents at once.</dd></div>
+              <div><dt>What was done</dt><dd>An automated script per machine: remove the old agent, install and verify the new one, email a status report.</dd></div>
+              <div class="ex-result"><dt>Result</dt><dd>Every machine reports its own state, so gaps show up immediately instead of during an incident.</dd></div>
+            </dl>
+          </article>
+          <article class="example">
+            <h3>Moving user data to Azure</h3>
+            <dl>
+              <div><dt>Challenge</dt><dd>User folders had to move from two older environments to a new cloud environment without losing data or permissions.</dd></div>
+              <div><dt>What was done</dt><dd>Automated migration in batches, with permissions reset and a separate log for every user.</dd></div>
+              <div class="ex-result"><dt>Result</dt><dd>The move ran in controlled waves, with a clear report sent to the service desk after every run.</dd></div>
+            </dl>
+          </article>
         </div>
       </div>
     </section>
@@ -265,7 +345,22 @@
       </div>
     </section>
 
-    <section class="section section-deep contact" id="contact">
+    <section class="section section-deep" id="faq">
+      <div class="container faq-wrap">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details class="faq-item"><summary>Do you issue invoices?</summary><p>Yes. Invoices are issued by a registered business in Israel, also for clients outside Israel.</p></details>
+          <details class="faq-item"><summary>How quickly will I get a reply?</summary><p>Every request gets an email reply within one working day.</p></details>
+          <details class="faq-item"><summary>How does remote access work, and is it safe?</summary><p>The connection happens only with your permission, through a secure remote tool. You can see on screen what is being done, and the connection is closed when the work is finished. Permanent access is set up only if we agree on it in advance, for example with a retainer.</p></details>
+          <details class="faq-item"><summary>What if the problem can&#x27;t be fixed remotely?</summary><p>For example, a failed hardware part. You get a clear diagnosis: what is broken, what to buy or who to call. You pay only for the time I worked.</p></details>
+          <details class="faq-item"><summary>How is the price set?</summary><p>By the type of work and the scope. The prices on this site are starting prices; the final price is agreed by email before we start.</p></details>
+          <details class="faq-item"><summary>We have an IT person. Why would we need you?</summary><p>For hard problems and projects that need senior experience: Active Directory, security, cloud and system migrations. I work alongside your team and leave clear documentation.</p></details>
+          <details class="faq-item"><summary>Do you work with clients outside Israel?</summary><p>Yes. All work is remote, so I work with businesses in Israel, Portugal and anywhere else. Communication in English, Hebrew and Russian; you are also welcome to write in Portuguese.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
       <canvas class="sea sea-still" aria-hidden="true"></canvas>
       <div class="container contact-grid">
         <div>
@@ -307,6 +402,11 @@
               <option>Automation</option>
               <option>Consulting / project</option>
               <option>Hour bank / retainer</option>
+              <option>Microsoft 365 Security Check</option>
+              <option>Licence Savings Review</option>
+              <option>Backup &amp; Restore Test</option>
+              <option>Active Directory Health Check</option>
+              <option>Senior engineer on call</option>
               <option>Other</option>
             </select>
           </div>
@@ -319,6 +419,7 @@
             Send a request <svg class="icon"><use href="#i-wake"/></svg>
           </button>
           <p class="form-status field-full" role="status" aria-live="polite"></p>
+          <p class="form-legal field-full">Your details are used only to reply to you. More in the <a href="privacy.html">privacy policy</a>.</p>
         </form>
       </div>
     </section>
@@ -332,6 +433,8 @@
         <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a href="privacy.html">privacy policy</a>
+        <a href="accessibility.html">Accessibility statement</a>
       </nav>
     </div>
   </footer>

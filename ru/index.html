@@ -80,7 +80,7 @@
       <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
         <a href="#services">Услуги</a>
         <a href="#process">Как это работает</a>
-        <a href="#tracks">Форматы работы</a>
+        <a href="#tracks">Цены</a>
         <a href="#about">Обо мне</a>
         <a href="#contact" class="nav-cta">Отправить заявку</a>
       </nav>
@@ -91,9 +91,12 @@
     <a href="#hero" data-label="Начало"><span class="sr-only">Начало</span></a>
     <a href="#direct" data-label="Почему напрямую"><span class="sr-only">Почему напрямую</span></a>
     <a href="#services" data-label="Услуги"><span class="sr-only">Услуги</span></a>
+    <a href="#packages" data-label="Пакеты"><span class="sr-only">Пакеты</span></a>
     <a href="#process" data-label="Как это работает"><span class="sr-only">Как это работает</span></a>
-    <a href="#tracks" data-label="Форматы работы"><span class="sr-only">Форматы работы</span></a>
+    <a href="#tracks" data-label="Цены"><span class="sr-only">Цены</span></a>
+    <a href="#examples" data-label="Примеры"><span class="sr-only">Примеры</span></a>
     <a href="#about" data-label="Обо мне"><span class="sr-only">Обо мне</span></a>
+    <a href="#faq" data-label="Вопросы"><span class="sr-only">Вопросы</span></a>
     <a href="#contact" data-label="Заявка"><span class="sr-only">Заявка</span></a>
   </nav>
 
@@ -215,7 +218,40 @@
       </div>
     </section>
 
-    <section class="section" id="process">
+    <section class="section" id="packages">
+      <div class="container">
+        <h2>Пакеты с фиксированной ценой</h2>
+        <p class="section-lead">Чётко определённая проверка с понятным результатом. Подходит, когда нужно понять, где вы находитесь, прежде чем решать, что исправлять.</p>
+        <div class="packages">
+          <article class="package">
+            <h3>Проверка безопасности Microsoft 365</h3>
+            <p class="pk-for">Для любого бизнеса, работающего с Microsoft 365</p>
+            <ul><li>Двухфакторный вход, учётные записи администраторов и общий доступ к файлам</li><li>Защита почты от подделки и фишинга</li><li>Список исправлений по приоритету</li></ul>
+            <div class="pk-foot"><p class="price">От 3 500 ₪ / 900 €</p><a class="btn btn-ghost" href="#contact" data-topic="Проверка безопасности Microsoft 365">Заказать проверку</a></div>
+          </article>
+          <article class="package">
+            <h3>Экономия на лицензиях</h3>
+            <p class="pk-for">Для компаний от 20 пользователей</p>
+            <ul><li>Неиспользуемые или неподходящие лицензии Microsoft 365</li><li>Доказательства из реальных данных о входах</li><li>Сколько можно экономить каждый месяц</li></ul>
+            <div class="pk-foot"><p class="price">От 2 000 ₪ / 500 €</p><a class="btn btn-ghost" href="#contact" data-topic="Экономия на лицензиях">Заказать проверку</a></div>
+          </article>
+          <article class="package">
+            <h3>Проверка бэкапа и восстановления</h3>
+            <p class="pk-for">Для малого и среднего бизнеса</p>
+            <ul><li>Реальное тестовое восстановление, а не только проверка статуса</li><li>Что защищено, а что нет</li><li>Рекомендации по закрытию пробелов</li></ul>
+            <div class="pk-foot"><p class="price">От 1 800 ₪ / 450 €</p><a class="btn btn-ghost" href="#contact" data-topic="Проверка бэкапа и восстановления">Заказать проверку</a></div>
+          </article>
+          <article class="package">
+            <h3>Проверка состояния Active Directory</h3>
+            <p class="pk-for">Для компаний с серверами и IT-командой</p>
+            <ul><li>Репликация, DNS и контроллеры домена</li><li>Устаревшие учётные записи, избыточные права и опасные настройки</li><li>Отчёт с оценками и план исправлений</li></ul>
+            <div class="pk-foot"><p class="price">От 2 800 ₪ / 700 €</p><a class="btn btn-ghost" href="#contact" data-topic="Проверка состояния Active Directory">Заказать проверку</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="process">
       <div class="container">
         <h2>Как это работает</h2>
         <p class="section-lead">Всё удалённо и по email. Не нужно ждать приезда техника.</p>
@@ -229,15 +265,59 @@
       </div>
     </section>
 
-    <section class="section section-deep" id="tracks">
+    <section class="section" id="tracks">
       <div class="container">
-        <h2>Форматы работы</h2>
-        <p class="section-lead">Выбирайте то, что подходит вашему бизнесу. Цена зависит от объёма и согласуется по email до начала работы.</p>
+        <h2>Форматы работы и цены</h2>
+        <p class="section-lead">Выбирайте то, что подходит вашему бизнесу. Здесь указаны стартовые цены; итоговая цена согласуется по email до начала работы.</p>
         <div class="tracks">
-          <div class="track"><h3>Разовое решение</h3><p>Одна проблема, одно решение. Вы платите только за сделанное.</p></div>
-          <div class="track"><h3>Проект</h3><p>Объём определяется заранее: переход на Microsoft 365, аудит безопасности, наведение порядка в Active Directory, создание инфраструктуры.</p></div>
-          <div class="track"><h3>Пакет часов</h3><p>Заранее оплаченный пакет часов, который используется по мере необходимости.</p></div>
-          <div class="track"><h3>Ежемесячное обслуживание</h3><p>Постоянная удалённая IT-поддержка за фиксированную ежемесячную плату.</p></div>
+          <div class="track"><h3>Разовое решение</h3><p>Одна проблема, одно решение. Вы платите только за сделанное.</p><p class="price"><span class="nw">От 250 ₪ / 50 € в час</span></p></div>
+          <div class="track"><h3>Проект</h3><p>Объём определяется заранее: переход на Microsoft 365, аудит безопасности, наведение порядка в Active Directory, создание инфраструктуры.</p><p class="price"><span class="nw">Фиксированная цена по объёму</span></p></div>
+          <div class="track"><h3>Пакет часов</h3><p>Заранее оплаченный пакет часов, который используется по мере необходимости.</p><p class="price"><span class="nw">10 часов: 2 300 ₪ / 450 €</span><span class="sep"> · </span><span class="nw">20 часов: 4 200 ₪ / 800 €</span></p></div>
+          <div class="track"><h3>Ежемесячное обслуживание</h3><p>Постоянная удалённая IT-поддержка за фиксированную ежемесячную плату.</p><p class="price"><span class="nw">Израиль: от 150 ₪ за рабочее место в месяц</span><span class="sep"> · </span><span class="nw">Европа: от 120 € в месяц</span></p></div>
+        </div>
+        <div class="oncall">
+          <div class="oncall-copy">
+            <h3>Старший инженер на связи для вашей IT-команды</h3>
+            <p>Для компаний, у которых уже есть IT-специалист или команда: ежемесячные часы на сложные проблемы, консультации и проекты, с прямым ответом старшего инженера.</p>
+          </div>
+          <div class="oncall-side">
+            <p class="price"><span class="nw">8 часов в месяц: 2 600 ₪ / 600 €</span></p>
+            <a class="btn btn-ghost" href="#contact" data-topic="Старший инженер на связи">Заказать проверку</a>
+          </div>
+        </div>
+        <p class="price-note">Работа старшего уровня (серверы, облако, безопасность и Active Directory) стоит 400 ₪ / 80 € в час. </p>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="examples">
+      <div class="container">
+        <h2>Примеры из реальной работы</h2>
+        <p class="section-lead">Реальные проекты из крупных корпоративных сред. Названия организаций не публикуются.</p>
+        <div class="examples">
+          <article class="example">
+            <h3>Аудит лицензий Microsoft 365 примерно для 3 000 учётных записей</h3>
+            <dl>
+              <div><dt>Задача</dt><dd>Проверка того, кто реально пользуется своей лицензией, велась вручную по трём разным источникам данных.</dd></div>
+              <div><dt>Что сделано</dt><dd>Я создал инструмент, который объединяет данные о входах из Active Directory и Microsoft 365 в одну картину.</dd></div>
+              <div class="ex-result"><dt>Результат</dt><dd>Найдено около 250 неиспользуемых лицензий E5 (примерно 8% учётных записей), каждая с доказательствами, и их можно было вернуть.</dd></div>
+            </dl>
+          </article>
+          <article class="example">
+            <h3>Замена системы защиты (EDR) для 3 000 пользователей и более 300 серверов</h3>
+            <dl>
+              <div><dt>Задача</dt><dd>Нужно было сменить поставщика защиты, не оставив компьютеры без защиты и не запуская два агента одновременно.</dd></div>
+              <div><dt>Что сделано</dt><dd>Автоматический скрипт на каждом компьютере: удаление старого агента, установка и проверка нового, отчёт о состоянии по email.</dd></div>
+              <div class="ex-result"><dt>Результат</dt><dd>Каждый компьютер сообщает о своём состоянии, и пробелы видны сразу, а не во время инцидента.</dd></div>
+            </dl>
+          </article>
+          <article class="example">
+            <h3>Перенос данных пользователей в Azure</h3>
+            <dl>
+              <div><dt>Задача</dt><dd>Папки пользователей нужно было перенести из двух старых сред в новую облачную, не потеряв данные и права доступа.</dd></div>
+              <div><dt>Что сделано</dt><dd>Автоматический перенос группами, со сбросом прав доступа и отдельным журналом для каждого пользователя.</dd></div>
+              <div class="ex-result"><dt>Результат</dt><dd>Перенос прошёл контролируемыми волнами, а после каждого запуска службе поддержки отправлялся понятный отчёт.</dd></div>
+            </dl>
+          </article>
         </div>
       </div>
     </section>
@@ -266,7 +346,22 @@
       </div>
     </section>
 
-    <section class="section section-deep contact" id="contact">
+    <section class="section section-deep" id="faq">
+      <div class="container faq-wrap">
+        <h2>Частые вопросы</h2>
+        <div class="faq">
+          <details class="faq-item"><summary>Вы выставляете счёт?</summary><p>Да. Счёт выставляет зарегистрированный в Израиле бизнес, в том числе клиентам за пределами Израиля.</p></details>
+          <details class="faq-item"><summary>Как быстро я получу ответ?</summary><p>На каждую заявку приходит ответ по email в течение одного рабочего дня.</p></details>
+          <details class="faq-item"><summary>Как работает удалённое подключение и безопасно ли это?</summary><p>Подключение происходит только с вашего разрешения, через защищённый инструмент удалённого доступа. Вы видите на экране, что делается, а по завершении работы подключение закрывается. Постоянный доступ настраивается только по предварительной договорённости, например при ежемесячном обслуживании.</p></details>
+          <details class="faq-item"><summary>Что, если проблему нельзя решить удалённо?</summary><p>Например, сломалась деталь оборудования. Вы получаете понятную диагностику: что сломалось, что купить или к кому обратиться. Оплачивается только время, которое я работал.</p></details>
+          <details class="faq-item"><summary>Как определяется цена?</summary><p>По типу работы и объёму. Цены на сайте стартовые; итоговая цена согласуется по email до начала работы.</p></details>
+          <details class="faq-item"><summary>У нас есть IT-специалист. Зачем нам вы?</summary><p>Для сложных проблем и проектов, где нужен опыт старшего уровня: Active Directory, безопасность, облако и миграции систем. Я работаю вместе с вашей командой и оставляю понятную документацию.</p></details>
+          <details class="faq-item"><summary>Вы работаете с клиентами за пределами Израиля?</summary><p>Да. Вся работа удалённая, поэтому я работаю с бизнесом в Израиле, Португалии и в любой другой стране. Общение на русском, английском и иврите; можно писать и на португальском.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
       <canvas class="sea sea-still" aria-hidden="true"></canvas>
       <div class="container contact-grid">
         <div>
@@ -308,6 +403,11 @@
               <option>Автоматизация</option>
               <option>Консалтинг / проект</option>
               <option>Пакет часов / обслуживание</option>
+              <option>Проверка безопасности Microsoft 365</option>
+              <option>Экономия на лицензиях</option>
+              <option>Проверка бэкапа и восстановления</option>
+              <option>Проверка состояния Active Directory</option>
+              <option>Старший инженер на связи</option>
               <option>Другое</option>
             </select>
           </div>
@@ -320,6 +420,7 @@
             Отправить заявку <svg class="icon"><use href="#i-wake"/></svg>
           </button>
           <p class="form-status field-full" role="status" aria-live="polite"></p>
+          <p class="form-legal field-full">Ваши данные используются только для ответа вам. Подробнее в разделе <a href="privacy.html">политика конфиденциальности</a>.</p>
         </form>
       </div>
     </section>
@@ -333,6 +434,8 @@
         <a href="#services">Услуги</a>
         <a href="#about">Обо мне</a>
         <a href="#contact">Заявка</a>
+        <a href="privacy.html">политика конфиденциальности</a>
+        <a href="accessibility.html">Заявление о доступности</a>
       </nav>
     </div>
   </footer>

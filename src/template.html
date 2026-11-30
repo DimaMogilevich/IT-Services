@@ -83,9 +83,12 @@
     <a href="#hero" data-label="{{trace_hero}}"><span class="sr-only">{{trace_hero}}</span></a>
     <a href="#direct" data-label="{{trace_direct}}"><span class="sr-only">{{trace_direct}}</span></a>
     <a href="#services" data-label="{{nav_services}}"><span class="sr-only">{{nav_services}}</span></a>
+    <a href="#packages" data-label="{{trace_packages}}"><span class="sr-only">{{trace_packages}}</span></a>
     <a href="#process" data-label="{{nav_process}}"><span class="sr-only">{{nav_process}}</span></a>
     <a href="#tracks" data-label="{{nav_tracks}}"><span class="sr-only">{{nav_tracks}}</span></a>
+    <a href="#examples" data-label="{{trace_examples}}"><span class="sr-only">{{trace_examples}}</span></a>
     <a href="#about" data-label="{{nav_about}}"><span class="sr-only">{{nav_about}}</span></a>
+    <a href="#faq" data-label="{{trace_faq}}"><span class="sr-only">{{trace_faq}}</span></a>
     <a href="#contact" data-label="{{trace_contact}}"><span class="sr-only">{{trace_contact}}</span></a>
   </nav>
 
@@ -168,7 +171,17 @@
       </div>
     </section>
 
-    <section class="section" id="process">
+    <section class="section" id="packages">
+      <div class="container">
+        <h2>{{pk_h2}}</h2>
+        <p class="section-lead">{{pk_lead}}</p>
+        <div class="packages">
+{{package_cards}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="process">
       <div class="container">
         <h2>{{process_h2}}</h2>
         <p class="section-lead">{{process_lead}}</p>
@@ -182,15 +195,36 @@
       </div>
     </section>
 
-    <section class="section section-deep" id="tracks">
+    <section class="section" id="tracks">
       <div class="container">
         <h2>{{tracks_h2}}</h2>
         <p class="section-lead">{{tracks_lead}}</p>
         <div class="tracks">
-          <div class="track"><h3>{{tr_1_h}}</h3><p>{{tr_1_p}}</p></div>
-          <div class="track"><h3>{{tr_2_h}}</h3><p>{{tr_2_p}}</p></div>
-          <div class="track"><h3>{{tr_3_h}}</h3><p>{{tr_3_p}}</p></div>
-          <div class="track"><h3>{{tr_4_h}}</h3><p>{{tr_4_p}}</p></div>
+          <div class="track"><h3>{{tr_1_h}}</h3><p>{{tr_1_p}}</p><p class="price">{{tr_1_price}}</p></div>
+          <div class="track"><h3>{{tr_2_h}}</h3><p>{{tr_2_p}}</p><p class="price">{{tr_2_price}}</p></div>
+          <div class="track"><h3>{{tr_3_h}}</h3><p>{{tr_3_p}}</p><p class="price">{{tr_3_price}}</p></div>
+          <div class="track"><h3>{{tr_4_h}}</h3><p>{{tr_4_p}}</p><p class="price">{{tr_4_price}}</p></div>
+        </div>
+        <div class="oncall">
+          <div class="oncall-copy">
+            <h3>{{oc_h}}</h3>
+            <p>{{oc_p}}</p>
+          </div>
+          <div class="oncall-side">
+            <p class="price">{{oc_price}}</p>
+            <a class="btn btn-ghost" href="#contact" data-topic="{{oc_topic}}">{{pk_cta}}</a>
+          </div>
+        </div>
+        <p class="price-note">{{price_note}} {{vat_note}}</p>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="examples">
+      <div class="container">
+        <h2>{{ex_h2}}</h2>
+        <p class="section-lead">{{ex_lead}}</p>
+        <div class="examples">
+{{example_items}}
         </div>
       </div>
     </section>
@@ -219,7 +253,16 @@
       </div>
     </section>
 
-    <section class="section section-deep contact" id="contact">
+    <section class="section section-deep" id="faq">
+      <div class="container faq-wrap">
+        <h2>{{faq_h2}}</h2>
+        <div class="faq">
+{{faq_items}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
       <canvas class="sea sea-still" aria-hidden="true"></canvas>
       <div class="container contact-grid">
         <div>
@@ -264,6 +307,7 @@
             {{cta}} <svg class="icon"><use href="#i-wake"/></svg>
           </button>
           <p class="form-status field-full" role="status" aria-live="polite"></p>
+          <p class="form-legal field-full">{{form_legal}} <a href="privacy.html">{{privacy_link}}</a>.</p>
         </form>
       </div>
     </section>
@@ -277,6 +321,8 @@
         <a href="#services">{{nav_services}}</a>
         <a href="#about">{{nav_about}}</a>
         <a href="#contact">{{trace_contact}}</a>
+        <a href="privacy.html">{{privacy_link}}</a>
+        <a href="accessibility.html">{{access_link}}</a>
       </nav>
     </div>
   </footer>

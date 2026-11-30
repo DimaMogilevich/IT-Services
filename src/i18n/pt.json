@@ -17,7 +17,7 @@
   "nav_label": "Navegação principal",
   "nav_services": "Serviços",
   "nav_process": "Como funciona",
-  "nav_tracks": "Modalidades",
+  "nav_tracks": "Preços",
   "nav_about": "Sobre mim",
   "cta": "Enviar pedido",
   "trace_label": "Secções da página",
@@ -120,8 +120,8 @@
   "st_4_p": "Ligação segura, apenas com a sua autorização, e desligada no fim do trabalho.",
   "st_5_h": "Resumo e documentação",
   "st_5_p": "Um resumo por email: o que foi encontrado, o que foi feito e o que se recomenda.",
-  "tracks_h2": "Modalidades de trabalho",
-  "tracks_lead": "Escolha o que melhor serve a sua empresa. O preço depende do âmbito e é acordado por email antes de começar.",
+  "tracks_h2": "Modalidades e preços",
+  "tracks_lead": "Escolha o que melhor serve a sua empresa. Estes são preços de partida; o preço final é acordado por email antes de começar.",
   "tr_1_h": "Intervenção pontual",
   "tr_1_p": "Um problema, uma solução. Paga apenas o que foi feito.",
   "tr_2_h": "Projeto",
@@ -154,6 +154,11 @@
     "Automação",
     "Consultoria / projeto",
     "Bolsa de horas / avença",
+    "Verificação de segurança Microsoft 365",
+    "Poupança em licenças",
+    "Teste de cópias de segurança e reposição",
+    "Verificação de saúde do Active Directory",
+    "Engenheiro sénior de prevenção",
     "Outro"
   ],
   "footer_tag": "Serviços de TI remotos para empresas",
@@ -170,5 +175,123 @@
     "l_name": "Nome",
     "l_company": "Empresa",
     "l_email": "Email"
-  }
+  },
+  "trace_packages": "Pacotes",
+  "trace_examples": "Exemplos",
+  "trace_faq": "Perguntas",
+  "tr_1_price": "Desde 50 € / hora",
+  "tr_2_price": "Preço fixo conforme o âmbito",
+  "tr_3_price": "10 horas: 450 € · 20 horas: 800 €",
+  "tr_4_price": "Desde 120 € / mês, com 2 horas incluídas",
+  "oc_h": "Um engenheiro sénior de prevenção para a sua equipa de TI",
+  "oc_p": "Para empresas que já têm um técnico ou uma equipa de TI: horas mensais para problemas difíceis, consultoria e projetos, com resposta direta de um engenheiro sénior.",
+  "oc_price": "8 horas / mês: 600 €",
+  "oc_topic": "Engenheiro sénior de prevenção",
+  "price_note": "Trabalho sénior (servidores, cloud, segurança e Active Directory): 80 € / hora.",
+  "vat_note": "",
+  "pk_h2": "Pacotes de preço fixo",
+  "pk_lead": "Uma verificação definida com um resultado claro. Útil quando quer saber onde está antes de decidir o que corrigir.",
+  "pk_cta": "Pedir esta verificação",
+  "packages": [
+    {
+      "name": "Verificação de segurança Microsoft 365",
+      "for": "Para qualquer empresa que use Microsoft 365",
+      "gets": [
+        "Autenticação de dois fatores, contas de administrador e partilha de ficheiros",
+        "Proteção do email contra falsificação e phishing",
+        "Lista de correções por prioridade"
+      ],
+      "price": "Desde 900 €"
+    },
+    {
+      "name": "Poupança em licenças",
+      "for": "Para empresas com 20 ou mais utilizadores",
+      "gets": [
+        "Licenças Microsoft 365 sem uso ou do tipo errado",
+        "Prova a partir dos dados reais de início de sessão",
+        "Quanto pode poupar todos os meses"
+      ],
+      "price": "Desde 500 €"
+    },
+    {
+      "name": "Teste de cópias de segurança e reposição",
+      "for": "Para pequenas e médias empresas",
+      "gets": [
+        "Uma reposição de teste real, não apenas uma verificação de estado",
+        "O que está protegido e o que não está",
+        "Recomendações para fechar as falhas"
+      ],
+      "price": "Desde 450 €"
+    },
+    {
+      "name": "Verificação de saúde do Active Directory",
+      "for": "Para empresas com servidores e equipa de TI",
+      "gets": [
+        "Replicação, DNS e controladores de domínio",
+        "Contas antigas, permissões a mais e configurações de risco",
+        "Relatório classificado e plano de correção"
+      ],
+      "price": "Desde 700 €"
+    }
+  ],
+  "ex_h2": "Exemplos de trabalho real",
+  "ex_lead": "Projetos reais em grandes ambientes empresariais. Os nomes das organizações não são publicados.",
+  "ex_l_problem": "Desafio",
+  "ex_l_done": "O que foi feito",
+  "ex_l_result": "Resultado",
+  "examples": [
+    {
+      "title": "Auditoria de licenças Microsoft 365 em cerca de 3 000 contas",
+      "problem": "A verificação de quem usava realmente a sua licença era feita à mão, a partir de três fontes de dados diferentes.",
+      "done": "Criei uma ferramenta que junta os dados de início de sessão do Active Directory e do Microsoft 365 numa só visão.",
+      "result": "Foram identificadas cerca de 250 licenças E5 sem uso (cerca de 8% das contas), cada uma com prova, que puderam ser recuperadas."
+    },
+    {
+      "title": "Substituição da plataforma de segurança (EDR) em 3 000 utilizadores e mais de 300 servidores",
+      "problem": "Era preciso mudar de fornecedor sem deixar computadores desprotegidos nem correr dois agentes ao mesmo tempo.",
+      "done": "Um script automático em cada computador: remover o agente antigo, instalar e verificar o novo, enviar um relatório por email.",
+      "result": "Cada computador reporta o seu estado, e as falhas aparecem de imediato, não durante um incidente."
+    },
+    {
+      "title": "Migração dos dados dos utilizadores para o Azure",
+      "problem": "As pastas dos utilizadores tinham de passar de dois ambientes antigos para um novo ambiente na cloud, sem perder dados nem permissões.",
+      "done": "Migração automática por lotes, com reposição das permissões e um registo separado para cada utilizador.",
+      "result": "A migração decorreu em fases controladas, com um relatório claro enviado ao suporte depois de cada execução."
+    }
+  ],
+  "faq_h2": "Perguntas frequentes",
+  "faq": [
+    {
+      "q": "Emite fatura?",
+      "a": "Sim. A fatura é emitida por uma empresa registada em Israel, também para clientes fora de Israel."
+    },
+    {
+      "q": "Em quanto tempo recebo resposta?",
+      "a": "Cada pedido recebe resposta por email no prazo de um dia útil."
+    },
+    {
+      "q": "Como funciona o acesso remoto e é seguro?",
+      "a": "A ligação só é feita com a sua autorização, através de uma ferramenta de acesso remoto segura. Vê no ecrã o que está a ser feito, e a ligação é desligada no fim do trabalho. O acesso permanente só é configurado se o combinarmos antecipadamente, por exemplo numa avença."
+    },
+    {
+      "q": "E se o problema não puder ser resolvido à distância?",
+      "a": "Por exemplo, uma peça de hardware avariada. Recebe um diagnóstico claro: o que avariou, o que comprar ou a quem recorrer. Paga apenas o tempo que trabalhei."
+    },
+    {
+      "q": "Como é definido o preço?",
+      "a": "Pelo tipo de trabalho e pelo âmbito. Os preços no site são preços de partida; o preço final é acordado por email antes de começar."
+    },
+    {
+      "q": "Já temos um técnico de informática. Porque precisaríamos de si?",
+      "a": "Para problemas difíceis e projetos que exigem experiência sénior: Active Directory, segurança, cloud e migrações de sistemas. Trabalho em conjunto com a sua equipa e deixo documentação clara."
+    },
+    {
+      "q": "Em que línguas posso contactá-lo?",
+      "a": "Pode escrever-me em português, inglês, russo ou hebraico."
+    }
+  ],
+  "form_legal": "Os seus dados são usados apenas para lhe responder. Mais informação na",
+  "privacy_link": "política de privacidade",
+  "access_link": "Declaração de acessibilidade",
+  "legal_back": "Voltar ao site"
 }

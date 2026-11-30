@@ -17,7 +17,7 @@
   "nav_label": "Main navigation",
   "nav_services": "Services",
   "nav_process": "How it works",
-  "nav_tracks": "Ways of working",
+  "nav_tracks": "Pricing",
   "nav_about": "About",
   "cta": "Send a request",
   "trace_label": "Position on page",
@@ -120,8 +120,8 @@
   "st_4_p": "A secure connection, only with your permission, closed when the work is done.",
   "st_5_h": "Summary and documentation",
   "st_5_p": "An email summary: what was found, what was done and what is recommended.",
-  "tracks_h2": "Ways of working",
-  "tracks_lead": "Choose what suits your business. The price depends on the scope and is agreed by email before work begins.",
+  "tracks_h2": "Ways of working and pricing",
+  "tracks_lead": "Choose what suits your business. These are starting prices; the final price is agreed by email before work begins.",
   "tr_1_h": "One-time fix",
   "tr_1_p": "One issue, one solution. You pay only for what was done.",
   "tr_2_h": "Project",
@@ -154,6 +154,11 @@
     "Automation",
     "Consulting / project",
     "Hour bank / retainer",
+    "Microsoft 365 Security Check",
+    "Licence Savings Review",
+    "Backup & Restore Test",
+    "Active Directory Health Check",
+    "Senior engineer on call",
     "Other"
   ],
   "footer_tag": "Remote IT services for businesses",
@@ -170,5 +175,123 @@
     "l_name": "Name",
     "l_company": "Company",
     "l_email": "Email"
-  }
+  },
+  "trace_packages": "Packages",
+  "trace_examples": "Examples",
+  "trace_faq": "FAQ",
+  "tr_1_price": "From 250 ₪ / 50 € per hour",
+  "tr_2_price": "Fixed price by scope",
+  "tr_3_price": "10 hours: 2,300 ₪ / 450 € · 20 hours: 4,200 ₪ / 800 €",
+  "tr_4_price": "Israel: from 150 ₪ per workstation a month · Europe: from 120 € a month",
+  "oc_h": "A senior engineer on call for your IT team",
+  "oc_p": "For companies that already have IT staff: monthly hours for hard problems, advice and projects, answered directly by a senior engineer.",
+  "oc_price": "8 hours a month: 2,600 ₪ / 600 €",
+  "oc_topic": "Senior engineer on call",
+  "price_note": "Senior work (servers, cloud, security and Active Directory) is charged at 400 ₪ / 80 € per hour.",
+  "vat_note": "",
+  "pk_h2": "Fixed-price packages",
+  "pk_lead": "A defined check with a clear result. Useful when you want to know where you stand before deciding what to fix.",
+  "pk_cta": "Order this check",
+  "packages": [
+    {
+      "name": "Microsoft 365 Security Check",
+      "for": "For every business using Microsoft 365",
+      "gets": [
+        "Two-factor sign-in, admin accounts and file sharing",
+        "Email protection against spoofing and phishing",
+        "A prioritised list of fixes"
+      ],
+      "price": "From 3,500 ₪ / 900 €"
+    },
+    {
+      "name": "Licence Savings Review",
+      "for": "For businesses with 20+ users",
+      "gets": [
+        "Microsoft 365 licences that are unused or the wrong type",
+        "Proof from real sign-in data",
+        "How much you can save each month"
+      ],
+      "price": "From 2,000 ₪ / 500 €"
+    },
+    {
+      "name": "Backup & Restore Test",
+      "for": "For small and mid-size businesses",
+      "gets": [
+        "A real test restore, not just a status check",
+        "What is backed up and what isn't",
+        "Recommendations to close the gaps"
+      ],
+      "price": "From 1,800 ₪ / 450 €"
+    },
+    {
+      "name": "Active Directory Health Check",
+      "for": "For companies with servers and an IT team",
+      "gets": [
+        "Replication, DNS and domain controllers",
+        "Stale accounts, excess rights and risky settings",
+        "A graded report and a fix plan"
+      ],
+      "price": "From 2,800 ₪ / 700 €"
+    }
+  ],
+  "ex_h2": "Examples from real work",
+  "ex_lead": "Real projects from large enterprise environments. Organisation names are not published.",
+  "ex_l_problem": "Challenge",
+  "ex_l_done": "What was done",
+  "ex_l_result": "Result",
+  "examples": [
+    {
+      "title": "Microsoft 365 licence audit across about 3,000 accounts",
+      "problem": "Checking who actually used their licence was done by hand, from three different data sources.",
+      "done": "I built a tool that merges sign-in data from Active Directory and Microsoft 365 into one view.",
+      "result": "About 250 unused E5 licences (around 8% of accounts) were identified, each backed by evidence, and could be reclaimed."
+    },
+    {
+      "title": "Replacing the EDR security platform for 3,000 users and 300+ servers",
+      "problem": "The security vendor had to change without leaving machines unprotected or running two agents at once.",
+      "done": "An automated script per machine: remove the old agent, install and verify the new one, email a status report.",
+      "result": "Every machine reports its own state, so gaps show up immediately instead of during an incident."
+    },
+    {
+      "title": "Moving user data to Azure",
+      "problem": "User folders had to move from two older environments to a new cloud environment without losing data or permissions.",
+      "done": "Automated migration in batches, with permissions reset and a separate log for every user.",
+      "result": "The move ran in controlled waves, with a clear report sent to the service desk after every run."
+    }
+  ],
+  "faq_h2": "Frequently asked questions",
+  "faq": [
+    {
+      "q": "Do you issue invoices?",
+      "a": "Yes. Invoices are issued by a registered business in Israel, also for clients outside Israel."
+    },
+    {
+      "q": "How quickly will I get a reply?",
+      "a": "Every request gets an email reply within one working day."
+    },
+    {
+      "q": "How does remote access work, and is it safe?",
+      "a": "The connection happens only with your permission, through a secure remote tool. You can see on screen what is being done, and the connection is closed when the work is finished. Permanent access is set up only if we agree on it in advance, for example with a retainer."
+    },
+    {
+      "q": "What if the problem can't be fixed remotely?",
+      "a": "For example, a failed hardware part. You get a clear diagnosis: what is broken, what to buy or who to call. You pay only for the time I worked."
+    },
+    {
+      "q": "How is the price set?",
+      "a": "By the type of work and the scope. The prices on this site are starting prices; the final price is agreed by email before we start."
+    },
+    {
+      "q": "We have an IT person. Why would we need you?",
+      "a": "For hard problems and projects that need senior experience: Active Directory, security, cloud and system migrations. I work alongside your team and leave clear documentation."
+    },
+    {
+      "q": "Do you work with clients outside Israel?",
+      "a": "Yes. All work is remote, so I work with businesses in Israel, Portugal and anywhere else. Communication in English, Hebrew and Russian; you are also welcome to write in Portuguese."
+    }
+  ],
+  "form_legal": "Your details are used only to reply to you. More in the",
+  "privacy_link": "privacy policy",
+  "access_link": "Accessibility statement",
+  "legal_back": "Back to the site"
 }

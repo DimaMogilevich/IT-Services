@@ -30,14 +30,39 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
-def rel(from_lang, to_lang, langs):
+LEGAL_PAGES = {"privacy": "privacy_link", "accessibility": "access_link"}   # file name -> title key
+
+
+def rel(from_lang, to_lang, langs, page="index.html"):
     """Relative link from one language page to another (works on GitHub Pages and from disk)."""
     up = "../" if langs[from_lang]["path"] else ""
-    return f"{up}{langs[to_lang]['path']}index.html"
+    return f"{up}{langs[to_lang]['path']}{page}"
+
+
+def lang_menu(code, langs, page="index.html"):
+    items = []
+    for c in ORDER:
+        o = langs[c]
+        cur = ' aria-current="page" class="current"' if c == code else ""
+        items.append(
+            f'            <li><a href="{rel(code, c, langs, page)}" hreflang="{o["hreflang"]}" lang="{o["lang"]}"{cur}>'
+            f'<span class="lm-code">{o["lang_code"]}</span><span class="lm-name">{esc(o["lang_native"])}</span></a></li>')
+    return "\n".join(items)
+
+
+def fill(tpl, values, label, problems):
+    out = re.sub(r"\{\{(\w+)\}\}", lambda m: values.get(m.group(1), m.group(0)), tpl)
+    left = re.findall(r"\{\{\w+\}\}", out)
+    if left:
+        problems.append(f"{label}: unfilled placeholders {sorted(set(left))}")
+    if "—" in out or "–" in out:
+        problems.append(f"{label}: contains a long dash (rule: use ' - ')")
+    return out
 
 
 def main():
     template = (SRC / "template.html").read_text(encoding="utf-8")
+    page_tpl = (SRC / "page.html").read_text(encoding="utf-8")
     site = json.loads((SRC / "site.json").read_text(encoding="utf-8"))
     base = site.get("site_url", "").strip()
     if base and not base.endswith("/"):
@@ -70,15 +95,10 @@ def main():
             f'  <link rel="preload" href="{root}assets/fonts/{f}" as="font" type="font/woff2" crossorigin>'
             for f in FONT_PRELOADS[code])
 
-        items = []
-        for c in ORDER:
-            o = langs[c]
-            cur = c == code
-            items.append(
-                f'            <li><a href="{rel(code, c, langs)}" hreflang="{o["hreflang"]}" lang="{o["lang"]}"'
-                f'{" aria-current=\"page\" class=\"current\"" if cur else ""}>'
-                f'<span class="lm-code">{o["lang_code"]}</span><span class="lm-name">{esc(o["lang_native"])}</span></a></li>')
-        values["lang_menu"] = "\n".join(items)
+        values["lang_menu"] = lang_menu(code, langs)
+        # keep each price chunk ("10 hours: 2,300 ₪") on one line; chunks are separated by " · "
+        for k in [k for k in values if k.endswith("_price")]:
+            values[k] = '<span class="sep"> · </span>'.join(f'<span class="nw">{part}</span>' for part in values[k].split(" · "))
 
         rows = []
         for s in d["services"]:
@@ -90,21 +110,58 @@ def main():
                 f'          </div>')
         values["svc_rows"] = "\n".join(rows)
 
+        cards = []
+        for pk in d["packages"]:
+            gets = "".join(f"<li>{esc(g)}</li>" for g in pk["gets"])
+            cards.append(
+                f'          <article class="package">\n'
+                f'            <h3>{esc(pk["name"])}</h3>\n'
+                f'            <p class="pk-for">{esc(pk["for"])}</p>\n'
+                f'            <ul>{gets}</ul>\n'
+                f'            <div class="pk-foot"><p class="price">{esc(pk["price"])}</p>'
+                f'<a class="btn btn-ghost" href="#contact" data-topic="{esc(pk["name"])}">{esc(d["pk_cta"])}</a></div>\n'
+                f'          </article>')
+        values["package_cards"] = "\n".join(cards)
+
+        exs = []
+        for ex in d["examples"]:
+            exs.append(
+                f'          <article class="example">\n'
+                f'            <h3>{esc(ex["title"])}</h3>\n'
+                f'            <dl>\n'
+                f'              <div><dt>{esc(d["ex_l_problem"])}</dt><dd>{esc(ex["problem"])}</dd></div>\n'
+                f'              <div><dt>{esc(d["ex_l_done"])}</dt><dd>{esc(ex["done"])}</dd></div>\n'
+                f'              <div class="ex-result"><dt>{esc(d["ex_l_result"])}</dt><dd>{esc(ex["result"])}</dd></div>\n'
+                f'            </dl>\n'
+                f'          </article>')
+        values["example_items"] = "\n".join(exs)
+
+        values["faq_items"] = "\n".join(
+            f'          <details class="faq-item"><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>'
+            for f in d["faq"])
+
         values["topic_options"] = "\n".join(f"              <option>{esc(t)}</option>" for t in d["topics"])
         values["js_strings"] = json.dumps(d["js"], ensure_ascii=False).replace("</", "<\\/")
 
-        out = re.sub(r"\{\{(\w+)\}\}", lambda m: values.get(m.group(1), m.group(0)), tpl)
-
-        left = re.findall(r"\{\{\w+\}\}", out)
-        if left:
-            problems.append(f"{code}: unfilled placeholders {sorted(set(left))}")
-        if "—" in out or "–" in out:
-            problems.append(f"{code}: contains a long dash (rule: use ' - ')")
-
+        out = fill(tpl, values, code, problems)
         target = ROOT / d["path"] / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(out, encoding="utf-8", newline="\n")
         print(f"built {target.relative_to(ROOT)}")
+
+        # Legal pages (privacy policy, accessibility statement) in the same language folder
+        for page, title_key in LEGAL_PAGES.items():
+            pv = dict(values)
+            pv["page_title"] = esc(d[title_key][:1].upper() + d[title_key][1:])
+            pv["page_body"] = (SRC / "legal" / code / f"{page}.html").read_text(encoding="utf-8")
+            pv["lang_menu"] = lang_menu(code, langs, f"{page}.html")
+            if base:
+                pv["hreflang_links"] = "\n".join(
+                    f'  <link rel="alternate" hreflang="{langs[c]["hreflang"]}" href="{esc(base + langs[c]["path"] + page + ".html")}">'
+                    for c in ORDER)
+            lt = ROOT / d["path"] / f"{page}.html"
+            lt.write_text(fill(page_tpl, pv, f"{code}/{page}", problems), encoding="utf-8", newline="\n")
+            print(f"built {lt.relative_to(ROOT)}")
 
     if base:
         urls = "\n".join(
