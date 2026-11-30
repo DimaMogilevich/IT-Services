@@ -43,9 +43,9 @@
   "direct_4_h": "Price agreed in advance",
   "direct_4_p": "Before we start, scope and price are agreed by email. No surprises at the end.",
   "svc_h2": "Services, from small fixes to complex projects",
-  "svc_lead_a": "All services are delivered remotely. Can't find what you need?",
+  "svc_lead_a": "All services are delivered remotely. Need something not listed here?",
   "svc_lead_link": "Write to me",
-  "svc_lead_b": ", it's probably possible too.",
+  "svc_lead_b": " and we'll look at it together.",
   "svc_col_name": "Service",
   "svc_col_pain": "What you're dealing with",
   "svc_col_get": "What you get",
@@ -262,36 +262,38 @@
   "faq_h2": "Frequently asked questions",
   "faq": [
     {
-      "q": "Do you issue invoices?",
-      "a": "Yes. Invoices are issued by a registered business in Israel, also for clients outside Israel."
+      "q": "How is remote access done, and how is it secured?",
+      "a": "Through a secure remote access tool, and only with your approval for each session. Under a monthly agreement we can set up a dedicated account with least-privilege rights, so issues and maintenance are handled without waiting for approval each time. Every action is recorded in the work summary."
     },
     {
-      "q": "How quickly will I get a reply?",
-      "a": "Every request gets an email reply within one working day."
+      "q": "How do you work alongside an existing IT team?",
+      "a": "As a senior escalation point for complex problems and projects: Active Directory, security, cloud and system migrations. Work is fully coordinated with your team, and every change is documented and handed over to them."
     },
     {
-      "q": "How does remote access work, and is it safe?",
-      "a": "The connection happens only with your permission, through a secure remote tool. You can see on screen what is being done, and the connection is closed when the work is finished. Permanent access is set up only if we agree on it in advance, for example with a retainer."
+      "q": "What does a monthly service agreement include?",
+      "a": "Ongoing remote user support, updates and maintenance, backup checks and a monthly report, within the agreed scope. The price depends on the number of workstations and systems, and response times are set in the agreement."
     },
     {
-      "q": "What if the problem can't be fixed remotely?",
-      "a": "For example, a failed hardware part. You get a clear diagnosis: what is broken, what to buy or who to call. You pay only for the time I worked."
+      "q": "How is work priced?",
+      "a": "Support and short tasks by the hour, projects at a fixed price by scope, and checks at the package price. The quote is sent in writing and approved by you before work begins."
     },
     {
-      "q": "How is the price set?",
-      "a": "By the type of work and the scope. The prices on this site are starting prices; the final price is agreed by email before we start."
+      "q": "Who holds the passwords and documentation?",
+      "a": "Your business does. All passwords, access rights and documentation are handed over to you and remain yours, so there is no dependency on an outside provider."
     },
     {
-      "q": "We have an IT person. Why would we need you?",
-      "a": "For hard problems and projects that need senior experience: Active Directory, security, cloud and system migrations. I work alongside your team and leave clear documentation."
+      "q": "What happens when on-site work is needed?",
+      "a": "Most work is done remotely. When physical work is needed, such as replacing a hardware part, you get an exact diagnosis and clear instructions for a local technician or the vendor."
     },
     {
-      "q": "Do you work with clients outside Israel?",
-      "a": "Yes. All work is remote, so I work with businesses in Israel, Portugal and anywhere else. Communication in English, Hebrew and Russian; you are also welcome to write in Portuguese."
+      "q": "What is the response time?",
+      "a": "Every request gets a reply within one working day. The service is available to businesses in Israel, Europe and worldwide, in English, Hebrew and Russian."
     }
   ],
   "form_legal": "Your details are used only to reply to you. More in the",
   "privacy_link": "privacy policy",
   "access_link": "Accessibility statement",
-  "legal_back": "Back to the site"
+  "legal_back": "Back to the site",
+  "oc_cta": "Ask for details",
+  "form_privacy_link": "privacy policy"
 }

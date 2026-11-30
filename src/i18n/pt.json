@@ -43,9 +43,9 @@
   "direct_4_h": "Preço acordado antecipadamente",
   "direct_4_p": "Antes de começar, o âmbito e o preço são acordados por email. Sem surpresas no fim.",
   "svc_h2": "Serviços, da pequena avaria ao projeto complexo",
-  "svc_lead_a": "Todos os serviços são prestados à distância. Não encontra o que procura?",
+  "svc_lead_a": "Todos os serviços são prestados à distância. Precisa de algo que não está aqui?",
   "svc_lead_link": "Escreva-me",
-  "svc_lead_b": ", provavelmente também é possível.",
+  "svc_lead_b": " e analisamos juntos.",
   "svc_col_name": "Serviço",
   "svc_col_pain": "O que está a acontecer",
   "svc_col_get": "O que recebe",
@@ -262,36 +262,38 @@
   "faq_h2": "Perguntas frequentes",
   "faq": [
     {
-      "q": "Emite fatura?",
-      "a": "Sim. A fatura é emitida por uma empresa registada em Israel, também para clientes fora de Israel."
+      "q": "Como é feito o acesso remoto e como é protegido?",
+      "a": "Através de uma ferramenta de acesso remoto segura, e apenas com a sua autorização para cada sessão. Numa avença mensal é possível criar uma conta dedicada com permissões mínimas, para tratar problemas e manutenção sem esperar por autorização de cada vez. Cada ação fica registada no resumo do trabalho."
     },
     {
-      "q": "Em quanto tempo recebo resposta?",
-      "a": "Cada pedido recebe resposta por email no prazo de um dia útil."
+      "q": "Como trabalha com uma equipa de TI existente?",
+      "a": "Como ponto de escalonamento sénior para problemas complexos e projetos: Active Directory, segurança da informação, cloud e migrações de sistemas. O trabalho é coordenado com a equipa, e cada alteração é documentada e entregue à equipa."
     },
     {
-      "q": "Como funciona o acesso remoto e é seguro?",
-      "a": "A ligação só é feita com a sua autorização, através de uma ferramenta de acesso remoto segura. Vê no ecrã o que está a ser feito, e a ligação é desligada no fim do trabalho. O acesso permanente só é configurado se o combinarmos antecipadamente, por exemplo numa avença."
+      "q": "O que inclui uma avença mensal?",
+      "a": "Suporte remoto contínuo aos utilizadores, atualizações e manutenção, verificação das cópias de segurança e um relatório mensal, dentro do âmbito acordado. O preço depende do número de postos e de sistemas, e os tempos de resposta ficam definidos no acordo."
     },
     {
-      "q": "E se o problema não puder ser resolvido à distância?",
-      "a": "Por exemplo, uma peça de hardware avariada. Recebe um diagnóstico claro: o que avariou, o que comprar ou a quem recorrer. Paga apenas o tempo que trabalhei."
+      "q": "Como é calculado o preço?",
+      "a": "Suporte e tarefas curtas à hora, projetos a preço fixo conforme o âmbito, e verificações ao preço do pacote. O orçamento é enviado por escrito e aprovado por si antes de começar."
     },
     {
-      "q": "Como é definido o preço?",
-      "a": "Pelo tipo de trabalho e pelo âmbito. Os preços no site são preços de partida; o preço final é acordado por email antes de começar."
+      "q": "Quem fica com as palavras-passe e a documentação?",
+      "a": "A sua empresa. Todas as palavras-passe, acessos e documentação são entregues à empresa e continuam a ser seus, sem dependência de um fornecedor externo."
     },
     {
-      "q": "Já temos um técnico de informática. Porque precisaríamos de si?",
-      "a": "Para problemas difíceis e projetos que exigem experiência sénior: Active Directory, segurança, cloud e migrações de sistemas. Trabalho em conjunto com a sua equipa e deixo documentação clara."
+      "q": "E quando é preciso intervenção no local?",
+      "a": "A maior parte do trabalho é feita à distância. Quando é preciso trabalho físico, como substituir uma peça de hardware, recebe um diagnóstico exato e instruções claras para um técnico local ou para o fornecedor."
     },
     {
-      "q": "Em que línguas posso contactá-lo?",
-      "a": "Pode escrever-me em português, inglês, russo ou hebraico."
+      "q": "Qual é o tempo de resposta?",
+      "a": "Cada pedido recebe resposta no prazo de um dia útil. Pode contactar-me em português, inglês, russo ou hebraico."
     }
   ],
   "form_legal": "Os seus dados são usados apenas para lhe responder. Mais informação na",
   "privacy_link": "política de privacidade",
   "access_link": "Declaração de acessibilidade",
-  "legal_back": "Voltar ao site"
+  "legal_back": "Voltar ao site",
+  "oc_cta": "Pedir detalhes",
+  "form_privacy_link": "política de privacidade"
 }
