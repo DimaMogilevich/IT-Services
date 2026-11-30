@@ -83,6 +83,18 @@ def main():
         values["form_key"] = esc(site.get("web3forms_access_key", "").strip())
         values["form_from"] = esc("Website " + d["lang_code"])
         values["canonical"] = esc(base + d["path"]) if base else ""
+        if base:
+            og = esc(base + "assets/og.png")
+            values["og_image_tags"] = (
+                f'  <meta property="og:image" content="{og}">\n'
+                f'  <meta property="og:image:width" content="1200">\n'
+                f'  <meta property="og:image:height" content="630">\n'
+                f'  <meta property="og:image:alt" content="{esc(d["brand_name"])} - {esc(d["brand_tag"])}">\n'
+                f'  <meta name="twitter:card" content="summary_large_image">\n'
+                f'  <meta name="twitter:image" content="{og}">'
+            )
+        else:
+            values["og_image_tags"] = "  <!-- og:image: set site_url in src/site.json and add assets/og.png -->"
 
         if base:
             links = [f'  <link rel="alternate" hreflang="{langs[c]["hreflang"]}" href="{esc(base + langs[c]["path"])}">' for c in ORDER]

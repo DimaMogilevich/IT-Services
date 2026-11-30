@@ -110,7 +110,7 @@
         });
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    ['hero', 'direct', 'services', 'packages', 'process', 'tracks', 'examples', 'about', 'faq', 'contact'].forEach(function (id) {
+    ['hero', 'direct', 'services', 'examples', 'process', 'tracks', 'packages', 'about', 'faq', 'contact'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) spy.observe(el);
     });
