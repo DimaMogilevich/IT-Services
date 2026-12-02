@@ -296,5 +296,14 @@
   "legal_back": "Back to the site",
   "oc_cta": "Ask for details",
   "form_privacy_link": "privacy policy",
-  "nav_packages": "Packages"
+  "nav_packages": "Packages",
+  "a11y_open": "Accessibility menu",
+  "a11y_title": "Accessibility",
+  "a11y_text": "Text size",
+  "a11y_contrast": "High contrast",
+  "a11y_motion": "Pause animation",
+  "a11y_reset": "Reset",
+  "a11y_s1": "Normal",
+  "a11y_s2": "Large",
+  "a11y_s3": "Larger"
 }
