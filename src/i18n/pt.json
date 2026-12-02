@@ -33,7 +33,7 @@
   "quick_email_label": "Email para resposta",
   "hero_note": "A resposta chega por email. Prefere escrever diretamente?",
   "direct_h2": "Porquê trabalhar diretamente com um engenheiro sénior",
-  "direct_lead": "Trabalho direto com um engenheiro de infraestruturas sénior: profundidade real, responsabilidade pessoal do primeiro contacto ao fim, e documentação completa que fica consigo.",
+  "direct_lead": "Trabalho direto com um engenheiro de infraestruturas sénior: experiência aprofundada, responsabilidade pessoal do primeiro contacto ao fim, e documentação completa que fica consigo.",
   "direct_1_h": "Quem diagnostica é quem resolve",
   "direct_1_p": "Não há call center a reencaminhar o seu pedido. Trabalha com quem faz o trabalho, do primeiro contacto até ao fim.",
   "direct_2_h": "Resolver a causa",
@@ -82,7 +82,7 @@
       "id": "svc-infra",
       "icon": "i-server",
       "name": "Servidores, cloud e cópias de segurança",
-      "pain": "Um servidor antigo, cópias de segurança nunca testadas, a ideia de migrar para o Azure, ou um ambiente VMware que precisa de mão especializada.",
+      "pain": "Um servidor antigo, cópias de segurança nunca testadas, a ideia de migrar para o Azure, ou um ambiente VMware que precisa de intervenção especializada.",
       "get": "Infraestrutura estável e cópias de segurança testadas com uma reposição real."
     },
     {
@@ -97,14 +97,14 @@
       "icon": "i-code",
       "name": "Automação e ferramentas à medida",
       "pain": "A mesma tarefa manual todas as semanas e relatórios feitos à mão em Excel.",
-      "get": "Um script ou ferramenta que o faz sozinho."
+      "get": "Um script ou ferramenta que o faz automaticamente."
     },
     {
       "id": "svc-consult",
       "icon": "i-compass",
       "name": "Consultoria e projetos",
       "pain": "Precisa de planear uma migração de sistemas, ou a sua equipa de TI precisa de reforço sénior.",
-      "get": "Plano de trabalho, execução e documentação de passagem."
+      "get": "Plano de trabalho, execução e documentação de transição."
     }
   ],
   "process_h2": "Como funciona",
@@ -115,7 +115,7 @@
   "st_2_p": "Percebemos o que precisa e marcamos uma reunião online.",
   "st_3_h": "Preço acordado",
   "st_3_p": "Âmbito e preço fechados antecipadamente. O trabalho só começa com a sua aprovação.",
-  "st_commit_tag": "ponto de aprovação",
+  "st_commit_tag": "etapa de aprovação",
   "st_4_h": "Trabalho remoto",
   "st_4_p": "Ligação segura, apenas com a sua autorização, e desligada no fim do trabalho.",
   "st_5_h": "Resumo e documentação",
@@ -158,7 +158,7 @@
     "Poupança em licenças",
     "Teste de cópias de segurança e reposição",
     "Verificação de saúde do Active Directory",
-    "Engenheiro sénior de prevenção",
+    "Engenheiro sénior de apoio",
     "Outro"
   ],
   "footer_tag": "Serviços de TI remotos para empresas",
@@ -183,14 +183,14 @@
   "tr_2_price": "Preço fixo conforme o âmbito",
   "tr_3_price": "10 horas: 420 € · 20 horas: 760 €",
   "tr_4_price": "Desde 90 € / mês, com 2 horas incluídas",
-  "oc_h": "Um engenheiro sénior de prevenção para a sua equipa de TI",
+  "oc_h": "Um engenheiro sénior de apoio à sua equipa de TI",
   "oc_p": "Para empresas que já têm um técnico ou uma equipa de TI: horas mensais para problemas difíceis, consultoria e projetos, com resposta direta de um engenheiro sénior.",
   "oc_price": "8 horas / mês: 600 €",
-  "oc_topic": "Engenheiro sénior de prevenção",
+  "oc_topic": "Engenheiro sénior de apoio",
   "price_note": "Trabalho sénior (servidores, cloud, segurança e Active Directory): 75 € / hora. Automação e ferramentas à medida: desde 350 €.",
   "vat_note": "",
   "pk_h2": "Pacotes de preço fixo",
-  "pk_lead": "Uma verificação definida com um resultado claro. Útil quando quer saber onde está antes de decidir o que corrigir.",
+  "pk_lead": "Uma verificação definida com um resultado claro. Útil quando quer avaliar a situação atual antes de decidir o que corrigir.",
   "pk_cta": "Pedir esta verificação",
   "packages": [
     {
@@ -208,7 +208,7 @@
       "for": "Para empresas com 20 ou mais utilizadores",
       "gets": [
         "Licenças Microsoft 365 sem uso ou do tipo errado",
-        "Prova a partir dos dados reais de início de sessão",
+        "Com base em dados reais de início de sessão",
         "Quanto pode poupar todos os meses"
       ],
       "price": "Desde 500 €"
@@ -229,7 +229,7 @@
       "gets": [
         "Replicação, DNS e controladores de domínio",
         "Contas antigas, permissões a mais e configurações de risco",
-        "Relatório classificado e plano de correção"
+        "Relatório com avaliação do estado e plano de correção"
       ],
       "price": "Desde 700 €"
     }
