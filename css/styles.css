@@ -685,3 +685,8 @@ html.a11y-contrast main a:not(.btn):not(.nav-cta) { text-decoration: underline; 
 /* Pause animation */
 html.a11y-noanim .sea { display: none; }
 html.a11y-noanim *, html.a11y-noanim *::before, html.a11y-noanim *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; }
+
+/* Hero trust line (concrete result under the form) */
+.hero-trust { margin-top: 12px; font-size: 14.5px; line-height: 1.5; color: var(--mist); max-width: 56ch; }
+/* "Same approach for a 10-50 person office" note under the examples */
+.ex-note { margin-top: 30px; font-size: 17px; color: var(--mist); }

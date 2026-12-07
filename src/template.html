@@ -15,6 +15,7 @@
   <meta property="og:url" content="{{canonical}}">
   <meta property="og:locale" content="{{og_locale}}">
 {{og_image_tags}}
+{{jsonld}}
 {{font_preloads}}
   <link rel="stylesheet" href="{{root}}css/styles.css">
 </head>
@@ -101,7 +102,7 @@
       <canvas class="sea" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1><span class="line">{{hero_h1_a}}</span><br><span class="glow">{{hero_h1_b}}<svg class="trail" viewBox="0 0 400 30" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="trail-g" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#7FF3FF" stop-opacity="0"/><stop offset=".55" stop-color="#2AA8FF" stop-opacity=".7"/><stop offset="1" stop-color="#7FF3FF"/></linearGradient></defs><path d="M398 6 C 300 30, 190 26, 120 18 S 30 6, 8 12" fill="none" stroke="url(#trail-g)" stroke-width="2" stroke-linecap="round"/><circle cx="8" cy="12" r="3.5" fill="#EEF6FC"/></svg></span></h1>
+          <h1><span class="line">{{hero_h1_a}}</span><br><span class="glow">{{hero_h1_b}}</span></h1>
           <p class="lead">{{hero_lead}}</p>
 
           <form class="request-form quick" action="https://api.web3forms.com/submit" method="POST" novalidate>
@@ -125,6 +126,7 @@
             <p class="form-status field-full" role="status" aria-live="polite"></p>
           </form>
           <p class="hero-note">{{hero_note}} <a href="mailto:dimamogilevich@gmail.com" dir="ltr">dimamogilevich@gmail.com</a></p>
+          <p class="hero-trust">{{trust_line}}</p>
         </div>
       </div>
     </section>
@@ -181,6 +183,7 @@
         <div class="examples">
 {{example_items}}
         </div>
+        <p class="ex-note">{{ex_note}}</p>
       </div>
     </section>
 
@@ -288,18 +291,8 @@
             <input id="f-name" name="name" type="text" autocomplete="name" required>
           </div>
           <div class="field">
-            <label for="f-company">{{f_company}} <span class="opt">{{f_optional}}</span></label>
-            <input id="f-company" name="company" type="text" autocomplete="organization">
-          </div>
-          <div class="field">
-            <label for="f-email">{{f_email}}</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" required>
-          </div>
-          <div class="field">
-            <label for="f-topic">{{f_topic}}</label>
-            <select id="f-topic" name="topic">
-{{topic_options}}
-            </select>
+            <label for="f-contact">{{f_contact}}</label>
+            <input id="f-contact" name="contact" type="text" autocomplete="email" required>
           </div>
           <div class="field field-full">
             <label for="f-msg">{{f_msg}}</label>

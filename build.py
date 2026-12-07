@@ -97,6 +97,29 @@ def main():
             values["og_image_tags"] = "  <!-- og:image: set site_url in src/site.json and add assets/og.png -->"
 
         if base:
+            ld = {
+                "@context": "https://schema.org",
+                "@type": "ProfessionalService",
+                "name": d["brand_name"],
+                "description": d["meta_description"],
+                "url": base + d["path"],
+                "email": "dimamogilevich@gmail.com",
+                "inLanguage": d["lang"],
+                "areaServed": [
+                    {"@type": "Country", "name": "Israel"},
+                    {"@type": "Country", "name": "Portugal"},
+                    "Worldwide",
+                ],
+                "availableLanguage": ["he", "en", "ru", "pt"],
+                "serviceType": ["IT support", "Microsoft 365", "Active Directory",
+                                "Cloud", "Information security", "Automation"],
+                "provider": {"@type": "Person", "name": d["brand_name"]},
+            }
+            values["jsonld"] = '  <script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
+        else:
+            values["jsonld"] = "  <!-- JSON-LD: set site_url in src/site.json and rebuild -->"
+
+        if base:
             links = [f'  <link rel="alternate" hreflang="{langs[c]["hreflang"]}" href="{esc(base + langs[c]["path"])}">' for c in ORDER]
             links.append(f'  <link rel="alternate" hreflang="x-default" href="{esc(base + langs[X_DEFAULT]["path"])}">')
             values["hreflang_links"] = "\n".join(links)

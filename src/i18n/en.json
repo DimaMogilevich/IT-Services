@@ -6,8 +6,8 @@
   "hreflang": "en",
   "og_locale": "en_US",
   "path": "en/",
-  "meta_title": "Dima Mogilevich | Senior IT Infrastructure Engineer - Remote IT Services for Businesses",
-  "meta_description": "A senior IT infrastructure engineer working directly with you, remotely: IT support, Microsoft 365, Active Directory, security, servers and cloud, automation and projects. For businesses in Israel, Portugal and worldwide.",
+  "meta_title": "Remote IT Support & Infrastructure for Business | Dima Mogilevich",
+  "meta_description": "Remote IT support, Microsoft 365, cloud and security for business. One engineer, start to finish. Transparent prices, reply within one business day. For businesses in Israel and Portugal.",
   "skip": "Skip to content",
   "brand_name": "Dima Mogilevich",
   "brand_tag": "IT infrastructure engineer · Remote",
@@ -24,8 +24,8 @@
   "trace_hero": "Top",
   "trace_direct": "Why directly",
   "trace_contact": "Contact",
-  "hero_h1_a": "Senior IT engineer.",
-  "hero_h1_b": "Directly with you.",
+  "hero_h1_a": "Your remote IT partner for business",
+  "hero_h1_b": "One person is responsible for everything: me, personally",
   "hero_lead": "Remote IT services for businesses in Israel, Portugal and worldwide, from everyday issues to complete infrastructure. You work with one senior engineer from start to finish, not with a call center.",
   "quick_topic": "Quick request",
   "quick_msg_label": "What needs solving?",
@@ -131,8 +131,8 @@
   "tr_4_h": "Monthly retainer",
   "tr_4_p": "Ongoing remote IT support for a fixed monthly fee.",
   "about_h2": "About",
-  "about_1": "I'm Dima Mogilevich, an IT infrastructure engineer with more than 20 years of experience, from on-site technical support to running infrastructure in organisations with up to 70,000 users and more than 1,000 servers in a single environment.",
-  "about_2": "Today I bring the same standard of work to small and mid-size businesses, and to IT teams that need a senior expert for a hard problem or a project.",
+  "about_1": "I'm Dima Mogilevich, an IT infrastructure engineer with 21 years of experience, from on-site technical support to running infrastructure in organisations with up to 70,000 users and more than 1,000 servers in a single environment.",
+  "about_2": "Today I bring the same standard of work to small and mid-size businesses, and to IT teams that need an expert for a hard problem or a project.",
   "about_3": "Service languages: English, Hebrew and Russian. You're also welcome to write in Portuguese.",
   "certs_h": "Professional certifications",
   "cert_tech": "IT Technician & Networking",
@@ -158,7 +158,7 @@
     "Licence Savings Review",
     "Backup & Restore Test",
     "Active Directory Health Check",
-    "Senior engineer on call",
+    "Engineer on call",
     "Other"
   ],
   "footer_tag": "Remote IT services for businesses",
@@ -168,13 +168,14 @@
     "err_email": "That email address doesn't look right. Check it and try again.",
     "mailto_ok": "Your email app is opening with the message ready. Just press Send.",
     "sending": "Sending...",
-    "sent": "Request sent. The reply will come to your email.",
+    "sent": "Got it. I'll reply within one business day. All work is done remotely.",
     "failed": "Sending didn't work. You can write directly to ",
     "subject": "Request from the website - ",
     "general": "General",
     "l_name": "Name",
     "l_company": "Company",
-    "l_email": "Email"
+    "l_email": "Email",
+    "prefill_prefix": "I'd like to order: "
   },
   "trace_packages": "Packages",
   "trace_examples": "Examples",
@@ -183,11 +184,11 @@
   "tr_2_price": "Fixed price by scope",
   "tr_3_price": "10 hours: 1,700 ₪ / 420 € · 20 hours: 3,200 ₪ / 760 €",
   "tr_4_price": "Israel: from 125 ₪ per workstation a month · Europe: from 90 € a month",
-  "oc_h": "A senior engineer on call for your IT team",
-  "oc_p": "For companies that already have IT staff: monthly hours for hard problems, advice and projects, answered directly by a senior engineer.",
+  "oc_h": "An engineer on call for your IT team",
+  "oc_p": "For companies that already have IT staff: monthly hours for hard problems, advice and projects, answered directly by me.",
   "oc_price": "8 hours a month: 2,600 ₪ / 600 €",
-  "oc_topic": "Senior engineer on call",
-  "price_note": "Senior work (servers, cloud, security and Active Directory): 350 ₪ / 75 € per hour. Automation and custom tools: from 1,500 ₪ / 350 €.",
+  "oc_topic": "Engineer on call",
+  "price_note": "Complex work (servers, cloud, security and Active Directory): 350 ₪ / 75 € per hour. Automation and custom tools: from 1,500 ₪ / 350 €.",
   "vat_note": "",
   "pk_h2": "Fixed-price packages",
   "pk_lead": "A defined check with a clear result. Useful when you want to know where you stand before deciding what to fix.",
@@ -283,7 +284,7 @@
     },
     {
       "q": "What happens when on-site work is needed?",
-      "a": "Most work is done remotely. When physical work is needed, such as replacing a hardware part, you get an exact diagnosis and clear instructions for a local technician or the vendor."
+      "a": "I work fully remotely. If a task needs on-site presence, I can bring in a local specialist."
     },
     {
       "q": "What is the response time?",
@@ -305,5 +306,8 @@
   "a11y_reset": "Reset",
   "a11y_s1": "Normal",
   "a11y_s2": "Large",
-  "a11y_s3": "Larger"
+  "a11y_s3": "Larger",
+  "trust_line": "Found 250 unused Microsoft 365 licences at a client with 3,000 accounts · 21 years in enterprise IT",
+  "ex_note": "The same approach - for an office of 10 to 50 people.",
+  "f_contact": "Email or phone"
 }

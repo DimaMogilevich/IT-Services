@@ -6,8 +6,8 @@
   "hreflang": "pt-PT",
   "og_locale": "pt_PT",
   "path": "pt/",
-  "meta_title": "Dima Mogilevich | Engenheiro de Infraestruturas de TI Sénior - Serviços de TI Remotos para Empresas",
-  "meta_description": "Engenheiro de infraestruturas de TI sénior, a trabalhar diretamente consigo e à distância: suporte técnico, Microsoft 365, Active Directory, segurança da informação, servidores e cloud, automação e projetos. Para empresas em Portugal.",
+  "meta_title": "Suporte informático remoto para empresas | Dima Mogilevich",
+  "meta_description": "Suporte informático remoto, Microsoft 365, cloud e segurança para empresas. Um só engenheiro do pedido ao resultado. Preços claros, resposta em 1 dia útil. Para empresas em Portugal e Israel.",
   "skip": "Saltar para o conteúdo",
   "brand_name": "Dima Mogilevich",
   "brand_tag": "Engenheiro de infraestruturas de TI · Remoto",
@@ -24,8 +24,8 @@
   "trace_hero": "Início",
   "trace_direct": "Porquê diretamente",
   "trace_contact": "Contacto",
-  "hero_h1_a": "Engenheiro de TI sénior.",
-  "hero_h1_b": "Diretamente consigo.",
+  "hero_h1_a": "Parceiro de TI remoto para a sua empresa",
+  "hero_h1_b": "Uma só pessoa responsável por tudo: eu, pessoalmente",
   "hero_lead": "Serviços de TI remotos para empresas em Portugal, desde avarias do dia a dia até infraestruturas completas. Trabalha com um único engenheiro sénior do início ao fim, e não com um call center.",
   "quick_topic": "Pedido rápido",
   "quick_msg_label": "O que precisa de resolver?",
@@ -131,8 +131,8 @@
   "tr_4_h": "Avença mensal",
   "tr_4_p": "Suporte de TI contínuo e remoto, por um valor mensal fixo.",
   "about_h2": "Sobre mim",
-  "about_1": "Chamo-me Dima Mogilevich e sou engenheiro de infraestruturas de TI com mais de 20 anos de experiência, desde o suporte técnico no terreno até à gestão de infraestruturas em organizações com até 70 000 utilizadores e mais de 1 000 servidores num único ambiente.",
-  "about_2": "Hoje levo o mesmo nível de trabalho a pequenas e médias empresas, e a equipas de TI que precisam de um especialista sénior para um problema difícil ou um projeto.",
+  "about_1": "Chamo-me Dima Mogilevich e sou engenheiro de infraestruturas de TI com 21 anos de experiência, desde o suporte técnico no terreno até à gestão de infraestruturas em organizações com até 70 000 utilizadores e mais de 1 000 servidores num único ambiente.",
+  "about_2": "Hoje levo o mesmo nível de trabalho a pequenas e médias empresas, e a equipas de TI que precisam de um especialista para um problema difícil ou um projeto.",
   "about_3": "Pode contactar-me em português, inglês, russo ou hebraico.",
   "certs_h": "Certificações profissionais",
   "cert_tech": "Técnico de informática e redes",
@@ -158,7 +158,7 @@
     "Poupança em licenças",
     "Teste de cópias de segurança e reposição",
     "Verificação de saúde do Active Directory",
-    "Engenheiro sénior de apoio",
+    "Engenheiro de apoio",
     "Outro"
   ],
   "footer_tag": "Serviços de TI remotos para empresas",
@@ -168,13 +168,14 @@
     "err_email": "O endereço de email não parece correto. Verifique-o e tente novamente.",
     "mailto_ok": "A sua aplicação de email está a abrir com a mensagem pronta. Só falta clicar em Enviar.",
     "sending": "A enviar...",
-    "sent": "Pedido enviado. A resposta chegará ao seu email.",
+    "sent": "Recebido. Respondo dentro de um dia útil. Todo o trabalho é feito à distância.",
     "failed": "Não foi possível enviar. Pode escrever diretamente para ",
     "subject": "Pedido do site - ",
     "general": "Geral",
     "l_name": "Nome",
     "l_company": "Empresa",
-    "l_email": "Email"
+    "l_email": "Email",
+    "prefill_prefix": "Gostaria de pedir: "
   },
   "trace_packages": "Pacotes",
   "trace_examples": "Exemplos",
@@ -183,11 +184,11 @@
   "tr_2_price": "Preço fixo conforme o âmbito",
   "tr_3_price": "10 horas: 420 € · 20 horas: 760 €",
   "tr_4_price": "Desde 90 € / mês, com 2 horas incluídas",
-  "oc_h": "Um engenheiro sénior de apoio à sua equipa de TI",
-  "oc_p": "Para empresas que já têm um técnico ou uma equipa de TI: horas mensais para problemas difíceis, consultoria e projetos, com resposta direta de um engenheiro sénior.",
+  "oc_h": "Um engenheiro de apoio à sua equipa de TI",
+  "oc_p": "Para empresas que já têm um técnico ou uma equipa de TI: horas mensais para problemas difíceis, consultoria e projetos, com resposta direta minha.",
   "oc_price": "8 horas / mês: 600 €",
-  "oc_topic": "Engenheiro sénior de apoio",
-  "price_note": "Trabalho sénior (servidores, cloud, segurança e Active Directory): 75 € / hora. Automação e ferramentas à medida: desde 350 €.",
+  "oc_topic": "Engenheiro de apoio",
+  "price_note": "Trabalho complexo (servidores, cloud, segurança e Active Directory): 75 € / hora. Automação e ferramentas à medida: desde 350 €.",
   "vat_note": "",
   "pk_h2": "Pacotes de preço fixo",
   "pk_lead": "Uma verificação definida com um resultado claro. Útil quando quer avaliar a situação atual antes de decidir o que corrigir.",
@@ -283,7 +284,7 @@
     },
     {
       "q": "E quando é preciso intervenção no local?",
-      "a": "A maior parte do trabalho é feita à distância. Quando é preciso trabalho físico, como substituir uma peça de hardware, recebe um diagnóstico exato e instruções claras para um técnico local ou para o fornecedor."
+      "a": "Trabalho totalmente à distância. Se uma tarefa exigir presença no local, posso recorrer a um técnico local."
     },
     {
       "q": "Qual é o tempo de resposta?",
@@ -305,5 +306,8 @@
   "a11y_reset": "Repor",
   "a11y_s1": "Normal",
   "a11y_s2": "Grande",
-  "a11y_s3": "Maior"
+  "a11y_s3": "Maior",
+  "trust_line": "Encontrei 250 licenças Microsoft 365 por utilizar num cliente com 3 000 contas · 21 anos em TI empresarial",
+  "ex_note": "A mesma abordagem - para um escritório de 10 a 50 pessoas.",
+  "f_contact": "Email ou telefone"
 }

@@ -100,13 +100,12 @@
     nav.addEventListener('click', function (e) { if (e.target.closest('a')) closeMenu(); });
   }
 
-  /* ---------- "Order this check" buttons pre-select the topic in the contact form ---------- */
-  var topicSelect = document.getElementById('f-topic');
+  /* ---------- "Order this check" buttons pre-fill the message in the contact form ---------- */
+  var msgBox = document.getElementById('f-msg');
   document.querySelectorAll('[data-topic]').forEach(function (a) {
     a.addEventListener('click', function () {
-      if (!topicSelect) return;
-      var want = a.getAttribute('data-topic');
-      Array.prototype.forEach.call(topicSelect.options, function (o) { if (o.text === want) topicSelect.value = o.value; });
+      if (!msgBox) return;
+      msgBox.value = t('prefill_prefix') + a.getAttribute('data-topic');
     });
   });
   /* ---------- Language switcher ---------- */
