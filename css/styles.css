@@ -690,3 +690,19 @@ html.a11y-noanim *, html.a11y-noanim *::before, html.a11y-noanim *::after { anim
 .hero-trust { margin-top: 12px; font-size: 14.5px; line-height: 1.5; color: var(--mist); max-width: 56ch; }
 /* "Same approach for a 10-50 person office" note under the examples */
 .ex-note { margin-top: 30px; font-size: 17px; color: var(--mist); }
+
+/* ===== WhatsApp ===== */
+.wa-ico { fill: currentColor; stroke: none; }
+/* Header icon button */
+.wa-head { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--trace); color: #25D366; transition: border-color .2s, background .2s; }
+.wa-head:hover { border-color: #25D366; background: rgba(37, 211, 102, .1); }
+.wa-head .icon { width: 22px; height: 22px; }
+/* Hero button */
+.btn-wa { background: #25D366; color: #06281A; box-shadow: 0 6px 18px rgba(4, 16, 30, .35); }
+.btn-wa:hover { background: #2EE575; box-shadow: 0 10px 26px rgba(37, 211, 102, .3); }
+.btn-wa .icon { width: 22px; height: 22px; }
+.hero-wa { margin-top: 2px; width: fit-content; }
+/* Floating button (above the accessibility button, opposite the back-to-top) */
+.wa-fab { position: fixed; bottom: 90px; inset-inline-start: 26px; z-index: 46; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: #25D366; color: #fff; box-shadow: 0 8px 24px rgba(5, 18, 32, .45); transition: transform .2s, box-shadow .3s; }
+.wa-fab:hover { transform: translateY(-2px) scale(1.05); box-shadow: 0 12px 30px rgba(37, 211, 102, .45); }
+.wa-fab .icon { width: 30px; height: 30px; }

@@ -11,6 +11,7 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -80,6 +81,9 @@ def main():
 
         values = {k: esc(v) for k, v in d.items() if isinstance(v, str)}
         values["root"] = root
+        # WhatsApp deep link: number (digits only) + pre-filled message
+        wa_num = re.sub(r"\D", "", d.get("wa_number", ""))
+        values["wa_href"] = esc("https://wa.me/" + wa_num + "?text=" + urllib.parse.quote(d.get("wa_msg", "")))
         values["form_key"] = esc(site.get("web3forms_access_key", "").strip())
         values["form_from"] = esc("Website " + d["lang_code"])
         values["canonical"] = esc(base + d["path"]) if base else ""
